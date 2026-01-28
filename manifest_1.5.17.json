@@ -1,0 +1,23 @@
+{
+  "short_name": "Money Movers 1",
+  "name": "Money Movers 1",
+  "icons": [
+    {
+      "src": "https://img.gamedistribution.com/c035e676ef654227b1537dabbf194e00-512x512.jpg",
+      "type": "image/jpeg",
+      "sizes": "512x512",
+      "purpose": "any"
+    },
+    {
+      "src": "https://img.gamedistribution.com/c035e676ef654227b1537dabbf194e00-512x512.jpg",
+      "type": "image/png",
+      "sizes": "144x144",
+      "purpose": "any"
+    }
+  ],
+  "start_url": "/c035e676ef654227b1537dabbf194e00/index.html",
+  "background_color": "#3367D6",
+  "display": "standalone",
+  "scope": "/c035e676ef654227b1537dabbf194e00/",
+  "theme_color": "#3367D6"
+}
